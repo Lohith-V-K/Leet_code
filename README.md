@@ -221,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Lohith-V-K/Leet_code/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Lohith-V-K/Leet_code/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Lohith-V-K/Leet_code/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/Lohith-V-K/Leet_code/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Lohith-V-K/Leet_code/tree/master/0216-combination-sum-iii) |
 | [0784-letter-case-permutation](https://github.com/Lohith-V-K/Leet_code/tree/master/0784-letter-case-permutation) |
 ## Bit Manipulation
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Lohith-V-K/Leet_code/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Lohith-V-K/Leet_code/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/Lohith-V-K/Leet_code/tree/master/0127-word-ladder) |
+| [0131-palindrome-partitioning](https://github.com/Lohith-V-K/Leet_code/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/Lohith-V-K/Leet_code/tree/master/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Lohith-V-K/Leet_code/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0299-bulls-and-cows](https://github.com/Lohith-V-K/Leet_code/tree/master/0299-bulls-and-cows) |
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Lohith-V-K/Leet_code/tree/master/0055-jump-game) |
 | [0119-pascals-triangle-ii](https://github.com/Lohith-V-K/Leet_code/tree/master/0119-pascals-triangle-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Lohith-V-K/Leet_code/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0131-palindrome-partitioning](https://github.com/Lohith-V-K/Leet_code/tree/master/0131-palindrome-partitioning) |
 | [0338-counting-bits](https://github.com/Lohith-V-K/Leet_code/tree/master/0338-counting-bits) |
 | [0435-non-overlapping-intervals](https://github.com/Lohith-V-K/Leet_code/tree/master/0435-non-overlapping-intervals) |
 | [0542-01-matrix](https://github.com/Lohith-V-K/Leet_code/tree/master/0542-01-matrix) |
