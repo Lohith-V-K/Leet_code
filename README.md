@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Lohith-V-K/Leet_code/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Lohith-V-K/Leet_code/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Lohith-V-K/Leet_code/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Lohith-V-K/Leet_code/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Lohith-V-K/Leet_code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Lohith-V-K/Leet_code/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Lohith-V-K/Leet_code/tree/master/0090-subsets-ii) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Lohith-V-K/Leet_code/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Lohith-V-K/Leet_code/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Lohith-V-K/Leet_code/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Lohith-V-K/Leet_code/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Lohith-V-K/Leet_code/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Lohith-V-K/Leet_code/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Lohith-V-K/Leet_code/tree/master/0216-combination-sum-iii) |
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Lohith-V-K/Leet_code/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Lohith-V-K/Leet_code/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/Lohith-V-K/Leet_code/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/Lohith-V-K/Leet_code/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Lohith-V-K/Leet_code/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/Lohith-V-K/Leet_code/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/Lohith-V-K/Leet_code/tree/master/0131-palindrome-partitioning) |
@@ -531,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Lohith-V-K/Leet_code/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Lohith-V-K/Leet_code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Lohith-V-K/Leet_code/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Lohith-V-K/Leet_code/tree/master/0100-same-tree) |
@@ -648,6 +652,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Lohith-V-K/Leet_code/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Lohith-V-K/Leet_code/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Lohith-V-K/Leet_code/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/Lohith-V-K/Leet_code/tree/master/0542-01-matrix) |
